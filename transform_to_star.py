@@ -175,6 +175,21 @@ fact_transactions["detail_2"]     = fact_transactions["detail_2"].astype("string
 
 print(f"  Shape: {fact_transactions.shape[0]:,} total transactions successfully unpivoted.")
 
+#details on detail1 and detail2:
+#Credit Card (Channel 1)
+#detail_1 Merchant Group (e.g., Grocery, Gas, Dining)
+#detail_2 Merchant Name (e.g., SM Market, Shell)
+#Debit Card (Channel 2)
+#(Both are NULL because Debit didn't have extra details in the raw data)
+#Financial Digital (Channel 3)
+#detail_1 Transaction Type (e.g., Bills Payment, Load)
+#detail_2 NULL
+#InstaPay Incoming (Channel 4)
+#detail_1 Source Bank Name (e.g., BDO, GCash)
+#detail_2 BPI Account Category
+#InstaPay Outgoing (Channel 5)
+#detail_1 Receiving Bank Name (e.g., Maya, UnionBank)
+#detail_2 NULL
 # 5export to Parquet & CSV
 print("\nExporting to Parquet & CSV …")
 
